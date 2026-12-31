@@ -54,7 +54,7 @@ scroll_accumulator = 0
 # ==============================
 
 base_options = python.BaseOptions(
-    model_asset_path=r"C:\Users\HP\Desktop\hand-detection\hand_landmarker.task"
+    model_asset_path="hand_landmarker.task"
 )
 
 options = vision.HandLandmarkerOptions(
